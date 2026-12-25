@@ -1,0 +1,39 @@
+[workspace]
+name = "skyegg-ae"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = "==3.13.5"
+numpy = "==2.3.2"
+sympy = "==1.14.0"
+tqdm = "==4.67.1"
+mlir = "==20.1.8"
+
+[pypi-dependencies]
+egglog = "==11.1.0"
+ortools = "==9.14.6206"
+xdsl = "==0.50.0"
+networkx = "==3.5"
+pydot = "==4.0.1"
+matplotlib = "==3.10.6"
+seaborn = "==0.13.2"
+
+[activation.env]
+PYTHONHASHSEED = "0"
+PYTHONPATH = "skyegg-core"
+VIVADO_BIN = "/tools/Xilinx/Vivado/2024.1/bin/vivado"
+VITIS_BIN = "/tools/Xilinx/Vitis/2024.1/bin/v++"
+AHLS_SH = "/home/share/ahls/bin/ahls-sh"
+
+[tasks]
+smoke-test = "python skyegg-evaluation/smoke_test.py"
+profile = "python skyegg-profile/xilinx/profile.py && python skyegg-profile/altera/profile.py"
+eval-realcase = "python skyegg-evaluation/eval_realcase.py"
+plot-realcase = "python skyegg-evaluation/plot_realcase.py"
+eval-ablation = "python skyegg-evaluation/eval_ablation.py"
+plot-ablation = "python skyegg-evaluation/plot_ablation.py"
+eval-mapbuf = "python skyegg-evaluation/eval_mapbuf.py"
+plot-mapbuf = "python skyegg-evaluation/plot_mapbuf.py"
+eval-scalability = "python skyegg-evaluation/eval_scalability.py"
+plot-scalability = "python skyegg-evaluation/plot_scalability.py"

@@ -1,0 +1,11 @@
+.pixi/
+__pycache__/
+*.pyc
+skyegg-profile/*/out/_work/
+skyegg-evaluation/out/realcase/
+.pixi/
+__pycache__/
+*.pyc
+skyegg-evaluation/out/
+*.log
+___egraph*

@@ -1,0 +1,172 @@
+{
+  "floating_point_ip_configurations": [
+    {
+      "instruction": "Add_Subtract",
+      "bitwidth": 32,
+      "dsp_usage": "No_Usage",
+      "bram_usage": "default",
+      "max_latency": 12,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Add_Subtract",
+      "bitwidth": 32,
+      "dsp_usage": "Medium_Usage",
+      "bram_usage": "default",
+      "max_latency": 11,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Add_Subtract",
+      "bitwidth": 32,
+      "dsp_usage": "Full_Usage",
+      "bram_usage": "default",
+      "max_latency": 11,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Multiply",
+      "bitwidth": 32,
+      "dsp_usage": "No_Usage",
+      "bram_usage": "default",
+      "max_latency": 8,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Multiply",
+      "bitwidth": 32,
+      "dsp_usage": "Medium_Usage",
+      "bram_usage": "default",
+      "max_latency": 8,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Multiply",
+      "bitwidth": 32,
+      "dsp_usage": "Full_Usage",
+      "bram_usage": "default",
+      "max_latency": 6,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Divide",
+      "bitwidth": 32,
+      "dsp_usage": "default",
+      "bram_usage": "default",
+      "max_latency": 28,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Exponential",
+      "bitwidth": 32,
+      "dsp_usage": "No_Usage",
+      "bram_usage": "No_Usage",
+      "max_latency": 23,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Exponential",
+      "bitwidth": 32,
+      "dsp_usage": "No_Usage",
+      "bram_usage": "Full_Usage",
+      "max_latency": 24,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Exponential",
+      "bitwidth": 32,
+      "dsp_usage": "Medium_Usage",
+      "bram_usage": "No_Usage",
+      "max_latency": 20,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Exponential",
+      "bitwidth": 32,
+      "dsp_usage": "Medium_Usage",
+      "bram_usage": "Full_Usage",
+      "max_latency": 21,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Exponential",
+      "bitwidth": 32,
+      "dsp_usage": "Full_Usage",
+      "bram_usage": "No_Usage",
+      "max_latency": 29,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Exponential",
+      "bitwidth": 32,
+      "dsp_usage": "Full_Usage",
+      "bram_usage": "Full_Usage",
+      "max_latency": 29,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Logarithm",
+      "bitwidth": 32,
+      "dsp_usage": "No_Usage",
+      "bram_usage": "default",
+      "max_latency": 23,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Logarithm",
+      "bitwidth": 32,
+      "dsp_usage": "Medium_Usage",
+      "bram_usage": "default",
+      "max_latency": 22,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Logarithm",
+      "bitwidth": 32,
+      "dsp_usage": "Full_Usage",
+      "bram_usage": "default",
+      "max_latency": 28,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Reciprocal",
+      "bitwidth": 32,
+      "dsp_usage": "No_Usage",
+      "bram_usage": "default",
+      "max_latency": 36,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Reciprocal",
+      "bitwidth": 32,
+      "dsp_usage": "Full_Usage",
+      "bram_usage": "default",
+      "max_latency": 29,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Rec_Square_Root",
+      "bitwidth": 32,
+      "dsp_usage": "No_Usage",
+      "bram_usage": "default",
+      "max_latency": 37,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Rec_Square_Root",
+      "bitwidth": 32,
+      "dsp_usage": "Full_Usage",
+      "bram_usage": "default",
+      "max_latency": 32,
+      "min_latency": 0
+    },
+    {
+      "instruction": "Square_root",
+      "bitwidth": 32,
+      "dsp_usage": "default",
+      "bram_usage": "default",
+      "max_latency": 28,
+      "min_latency": 0
+    }
+  ]
+}

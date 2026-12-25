@@ -1,0 +1,536 @@
+{
+  "altera_fp_configurations": [
+    {
+      "base_config": "add_subtract_fp32_hard_fp_enabled",
+      "instruction": "add_subtract",
+      "backend_command": "FPAdd",
+      "bitwidth": 32,
+      "dsp_usage": "hard",
+      "hard_fp": true,
+      "points": [
+        {
+          "latency": 2,
+          "freq_mhz": 50
+        },
+        {
+          "latency": 3,
+          "freq_mhz": 400
+        }
+      ]
+    },
+    {
+      "base_config": "add_subtract_fp32_hard_fp_disabled",
+      "instruction": "add_subtract",
+      "backend_command": "FPAdd",
+      "bitwidth": 32,
+      "dsp_usage": "soft",
+      "hard_fp": false,
+      "points": [
+        {
+          "latency": 0,
+          "freq_mhz": 50
+        },
+        {
+          "latency": 1,
+          "freq_mhz": 100
+        },
+        {
+          "latency": 2,
+          "freq_mhz": 150
+        },
+        {
+          "latency": 3,
+          "freq_mhz": 250
+        },
+        {
+          "latency": 4,
+          "freq_mhz": 300
+        },
+        {
+          "latency": 5,
+          "freq_mhz": 350
+        },
+        {
+          "latency": 6,
+          "freq_mhz": 450
+        },
+        {
+          "latency": 7,
+          "freq_mhz": 500
+        },
+        {
+          "latency": 8,
+          "freq_mhz": 550
+        },
+        {
+          "latency": 10,
+          "freq_mhz": 600
+        },
+        {
+          "latency": 11,
+          "freq_mhz": 700
+        },
+        {
+          "latency": 12,
+          "freq_mhz": 800
+        }
+      ]
+    },
+    {
+      "base_config": "multiply_fp32_hard_fp_enabled",
+      "instruction": "multiply",
+      "backend_command": "FPMul",
+      "bitwidth": 32,
+      "dsp_usage": "hard",
+      "hard_fp": true,
+      "points": [
+        {
+          "latency": 2,
+          "freq_mhz": 50
+        },
+        {
+          "latency": 3,
+          "freq_mhz": 400
+        }
+      ]
+    },
+    {
+      "base_config": "multiply_fp32_hard_fp_disabled",
+      "instruction": "multiply",
+      "backend_command": "FPMul",
+      "bitwidth": 32,
+      "dsp_usage": "soft",
+      "hard_fp": false,
+      "points": [
+        {
+          "latency": 2,
+          "freq_mhz": 50
+        },
+        {
+          "latency": 3,
+          "freq_mhz": 250
+        },
+        {
+          "latency": 4,
+          "freq_mhz": 300
+        },
+        {
+          "latency": 5,
+          "freq_mhz": 400
+        },
+        {
+          "latency": 6,
+          "freq_mhz": 500
+        },
+        {
+          "latency": 7,
+          "freq_mhz": 550
+        },
+        {
+          "latency": 8,
+          "freq_mhz": 600
+        },
+        {
+          "latency": 9,
+          "freq_mhz": 800
+        }
+      ]
+    },
+    {
+      "base_config": "divide_fp32_hard_fp_not_available",
+      "instruction": "divide",
+      "backend_command": "FPDiv",
+      "bitwidth": 32,
+      "dsp_usage": "soft",
+      "hard_fp": false,
+      "points": [
+        {
+          "latency": 10,
+          "freq_mhz": 50
+        },
+        {
+          "latency": 11,
+          "freq_mhz": 200
+        },
+        {
+          "latency": 17,
+          "freq_mhz": 300
+        },
+        {
+          "latency": 20,
+          "freq_mhz": 400
+        },
+        {
+          "latency": 22,
+          "freq_mhz": 450
+        },
+        {
+          "latency": 26,
+          "freq_mhz": 500
+        },
+        {
+          "latency": 27,
+          "freq_mhz": 550
+        },
+        {
+          "latency": 31,
+          "freq_mhz": 600
+        },
+        {
+          "latency": 33,
+          "freq_mhz": 700
+        },
+        {
+          "latency": 36,
+          "freq_mhz": 800
+        }
+      ]
+    },
+    {
+      "base_config": "logarithm_fp32_hard_fp_disabled",
+      "instruction": "logarithm",
+      "backend_command": "FPLn",
+      "bitwidth": 32,
+      "dsp_usage": "soft",
+      "hard_fp": false,
+      "points": [
+        {
+          "latency": 8,
+          "freq_mhz": 50
+        },
+        {
+          "latency": 9,
+          "freq_mhz": 150
+        },
+        {
+          "latency": 10,
+          "freq_mhz": 200
+        },
+        {
+          "latency": 13,
+          "freq_mhz": 300
+        },
+        {
+          "latency": 15,
+          "freq_mhz": 350
+        },
+        {
+          "latency": 17,
+          "freq_mhz": 400
+        },
+        {
+          "latency": 18,
+          "freq_mhz": 450
+        },
+        {
+          "latency": 22,
+          "freq_mhz": 500
+        },
+        {
+          "latency": 26,
+          "freq_mhz": 600
+        },
+        {
+          "latency": 29,
+          "freq_mhz": 700
+        },
+        {
+          "latency": 33,
+          "freq_mhz": 800
+        }
+      ]
+    },
+    {
+      "base_config": "reciprocal_fp32_hard_fp_not_available",
+      "instruction": "reciprocal",
+      "backend_command": "FPInverse",
+      "bitwidth": 32,
+      "dsp_usage": "soft",
+      "hard_fp": false,
+      "points": [
+        {
+          "latency": 8,
+          "freq_mhz": 50
+        },
+        {
+          "latency": 11,
+          "freq_mhz": 300
+        },
+        {
+          "latency": 12,
+          "freq_mhz": 350
+        },
+        {
+          "latency": 14,
+          "freq_mhz": 400
+        },
+        {
+          "latency": 15,
+          "freq_mhz": 450
+        },
+        {
+          "latency": 18,
+          "freq_mhz": 500
+        },
+        {
+          "latency": 21,
+          "freq_mhz": 600
+        },
+        {
+          "latency": 22,
+          "freq_mhz": 700
+        },
+        {
+          "latency": 26,
+          "freq_mhz": 800
+        }
+      ]
+    },
+    {
+      "base_config": "rec_square_root_fp32_hard_fp_not_available",
+      "instruction": "rec_square_root",
+      "backend_command": "FPRecipSqrt",
+      "bitwidth": 32,
+      "dsp_usage": "soft",
+      "hard_fp": false,
+      "points": [
+        {
+          "latency": 6,
+          "freq_mhz": 50
+        },
+        {
+          "latency": 8,
+          "freq_mhz": 300
+        },
+        {
+          "latency": 9,
+          "freq_mhz": 400
+        },
+        {
+          "latency": 10,
+          "freq_mhz": 450
+        },
+        {
+          "latency": 12,
+          "freq_mhz": 500
+        },
+        {
+          "latency": 14,
+          "freq_mhz": 600
+        },
+        {
+          "latency": 15,
+          "freq_mhz": 700
+        },
+        {
+          "latency": 17,
+          "freq_mhz": 800
+        }
+      ]
+    },
+    {
+      "base_config": "square_root_fp32_hard_fp_not_available",
+      "instruction": "square_root",
+      "backend_command": "FPSqrt",
+      "bitwidth": 32,
+      "dsp_usage": "soft",
+      "hard_fp": false,
+      "points": [
+        {
+          "latency": 8,
+          "freq_mhz": 50
+        },
+        {
+          "latency": 9,
+          "freq_mhz": 250
+        },
+        {
+          "latency": 12,
+          "freq_mhz": 300
+        },
+        {
+          "latency": 15,
+          "freq_mhz": 400
+        },
+        {
+          "latency": 16,
+          "freq_mhz": 450
+        },
+        {
+          "latency": 19,
+          "freq_mhz": 500
+        },
+        {
+          "latency": 22,
+          "freq_mhz": 600
+        },
+        {
+          "latency": 24,
+          "freq_mhz": 700
+        },
+        {
+          "latency": 28,
+          "freq_mhz": 800
+        }
+      ]
+    },
+    {
+      "base_config": "multiply_add_fp32_hard_fp_enabled",
+      "instruction": "multiply_add",
+      "backend_command": "FPMultAdd",
+      "bitwidth": 32,
+      "dsp_usage": "hard",
+      "hard_fp": true,
+      "points": [
+        {
+          "latency": 2,
+          "freq_mhz": 50
+        },
+        {
+          "latency": 3,
+          "freq_mhz": 250
+        },
+        {
+          "latency": 4,
+          "freq_mhz": 400
+        }
+      ]
+    },
+    {
+      "base_config": "multiply_add_fp32_hard_fp_disabled",
+      "instruction": "multiply_add",
+      "backend_command": "FPMultAdd",
+      "bitwidth": 32,
+      "dsp_usage": "soft",
+      "hard_fp": false,
+      "points": [
+        {
+          "latency": 2,
+          "freq_mhz": 50
+        },
+        {
+          "latency": 3,
+          "freq_mhz": 100
+        },
+        {
+          "latency": 4,
+          "freq_mhz": 150
+        },
+        {
+          "latency": 5,
+          "freq_mhz": 200
+        },
+        {
+          "latency": 6,
+          "freq_mhz": 250
+        },
+        {
+          "latency": 8,
+          "freq_mhz": 300
+        },
+        {
+          "latency": 10,
+          "freq_mhz": 350
+        },
+        {
+          "latency": 12,
+          "freq_mhz": 450
+        },
+        {
+          "latency": 14,
+          "freq_mhz": 500
+        },
+        {
+          "latency": 15,
+          "freq_mhz": 550
+        },
+        {
+          "latency": 18,
+          "freq_mhz": 600
+        },
+        {
+          "latency": 19,
+          "freq_mhz": 650
+        },
+        {
+          "latency": 20,
+          "freq_mhz": 700
+        },
+        {
+          "latency": 21,
+          "freq_mhz": 750
+        },
+        {
+          "latency": 22,
+          "freq_mhz": 800
+        }
+      ]
+    },
+    {
+      "base_config": "exponential_fp32_hard_fp_disabled",
+      "instruction": "exponential",
+      "backend_command": "FPExp",
+      "bitwidth": 32,
+      "dsp_usage": "soft",
+      "hard_fp": false,
+      "points": [
+        {
+          "latency": 0,
+          "freq_mhz": 0
+        },
+        {
+          "latency": 1,
+          "freq_mhz": 30
+        },
+        {
+          "latency": 2,
+          "freq_mhz": 70
+        },
+        {
+          "latency": 3,
+          "freq_mhz": 110
+        },
+        {
+          "latency": 4,
+          "freq_mhz": 150
+        },
+        {
+          "latency": 5,
+          "freq_mhz": 190
+        },
+        {
+          "latency": 6,
+          "freq_mhz": 50
+        },
+        {
+          "latency": 7,
+          "freq_mhz": 250
+        },
+        {
+          "latency": 12,
+          "freq_mhz": 300
+        },
+        {
+          "latency": 14,
+          "freq_mhz": 450
+        },
+        {
+          "latency": 17,
+          "freq_mhz": 500
+        },
+        {
+          "latency": 18,
+          "freq_mhz": 550
+        },
+        {
+          "latency": 20,
+          "freq_mhz": 600
+        },
+        {
+          "latency": 24,
+          "freq_mhz": 800
+        }
+      ]
+    }
+  ]
+}
